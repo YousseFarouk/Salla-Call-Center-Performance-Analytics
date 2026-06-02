@@ -101,21 +101,12 @@ Focused drill-down page for diagnosing underperformance: a clustered bar chart s
 
 ---
 
-## 8. How to Use This Project
+## 🖥️ Dashboard Preview
 
-1. **View the Report:**
-   Download `Salla_Call_Center.pbix` and open in **Power BI Desktop** (free download at [powerbi.microsoft.com](https://powerbi.microsoft.com)).
 
-2. **Navigate Pages:**
-   Use the **Home** page buttons to jump between Overview, monthly pages, and the Why page.
 
-3. **Filter by Project or Month:**
-   Each page contains slicers to isolate a specific project or time window.
+https://github.com/user-attachments/assets/3f7a2ad6-0606-4553-9775-2a1053367359
 
-4. **Interpret Agent Performance:**
-   February, March, and April pages rank agents by handled calls and abandonment rate — use these to identify who needs coaching and who should be benchmarked.
 
-5. **Documentation:**
-   KPI definitions and DAX logic are described in Section 5 above.
 
 ---
